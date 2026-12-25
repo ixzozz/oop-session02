@@ -1,0 +1,16 @@
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\bin\Debug\net10.0\OOP02.exe
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\bin\Debug\net10.0\OOP02.deps.json
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\bin\Debug\net10.0\OOP02.runtimeconfig.json
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\bin\Debug\net10.0\OOP02.runtimeconfig.dev.json
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\bin\Debug\net10.0\OOP02.dll
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\bin\Debug\net10.0\OOP02.pdb
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\obj\Debug\net10.0\OOP02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\obj\Debug\net10.0\OOP02.AssemblyInfoInputs.cache
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\obj\Debug\net10.0\OOP02.AssemblyInfo.cs
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\obj\Debug\net10.0\OOP02.csproj.CoreCompileInputs.cache
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\obj\Debug\net10.0\OOP02.dll
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\obj\Debug\net10.0\refint\OOP02.dll
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\obj\Debug\net10.0\OOP02.pdb
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\obj\Debug\net10.0\OOP02.genruntimeconfig.cache
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\obj\Debug\net10.0\ref\OOP02.dll
+C:\Users\ziad mahomoud\source\repos\OOP02\OOP02\obj\Debug\net10.0\OOP02.csproj.Up2Date
